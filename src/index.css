@@ -1,0 +1,61 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #000000;
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+}
+
+.container {
+    text-align: center;
+    width: 100%;
+    max-width: 600px;
+    padding: 0 20px;
+}
+
+.main-title {
+    color: #2f8d2f;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.sub-title {
+    font-size: 22px;
+    font-weight: bold;
+    color: #000000;
+    margin-bottom: 25px;
+}
+
+.list-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.list-item {
+    background-color: #f5f5f5;
+    padding: 14px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.list-item:hover {
+    background-color: #e8e8e8;
+}
+
+.lang-name {
+    font-weight: bold;
+}
+
+.lang-founder {
+    color: #333333;
+}
